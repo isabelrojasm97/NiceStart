@@ -9,16 +9,6 @@
     android:background="@drawable/gradient"
     tools:context=".MainActivity">
 
-    <TextView
-        android:id="@+id/tvHello"
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:text="Hello World!"
-        app:layout_constraintBottom_toBottomOf="parent"
-        app:layout_constraintEnd_toEndOf="parent"
-        app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintTop_toTopOf="parent" />
-
     <ImageView
         android:id="@+id/logo"
         android:layout_width="80dp"
@@ -73,9 +63,30 @@
 
     </com.google.android.material.textfield.TextInputLayout>
 
+<!--    <Button-->
+<!--        android:layout_width="100dp"-->
+<!--        android:layout_height="50dp"-->
+
+<!--    Refactor -> style-->
+
     <Button
-        android:layout_width="100dp"
-        android:layout_height="50dp"
+
+        android:id="@+id/button2"
+        style="@style/ButtonArriba"
+        android:text="Button"
+        tools:layout_editor_absoluteX="156dp"
+        tools:layout_editor_absoluteY="322dp" />
+
+    <Button
+        android:id="@+id/button3"
+        style="@style/ButtonAbajo"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Button"
+        tools:layout_editor_absoluteX="156dp"
+        tools:layout_editor_absoluteY="382dp" />
+    <!-- style="=@style/myButton" Se le crea esto al hacer refactor-->
+    />
 
 
 </androidx.constraintlayout.widget.ConstraintLayout>
