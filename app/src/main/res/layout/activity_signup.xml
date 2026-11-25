@@ -7,7 +7,7 @@
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     android:background="@drawable/gradient"
-    tools:context=".signup">
+    tools:context=".Signup">
 
     <ImageView
         android:id="@+id/logo"
@@ -27,7 +27,7 @@
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintTop_toBottomOf="@+id/logo"
-        app:startIconDrawable="@drawable/usericon">
+        >
 
         <EditText
             android:layout_width="match_parent"
@@ -48,7 +48,7 @@
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintTop_toBottomOf="@+id/til1"
         app:passwordToggleEnabled="true"
-        app:startIconDrawable="@drawable/keyicon">
+        >
 
         <EditText
             android:id="@+id/password"
@@ -69,24 +69,24 @@
 
     <!--    Refactor -> style-->
 
-    <Button
+<!--    <Button-->
 
-        android:id="@+id/button2"
-        style="@style/ButtonArriba"
-        android:text="Button"
-        tools:layout_editor_absoluteX="156dp"
-        tools:layout_editor_absoluteY="322dp" />
+<!--        android:id="@+id/button2"-->
+<!--        style="@style/ButtonArriba"-->
+<!--        android:text="Button"-->
+<!--        tools:layout_editor_absoluteX="156dp"-->
+<!--        tools:layout_editor_absoluteY="322dp" />-->
 
-    <Button
-        android:id="@+id/button3"
-        style="@style/ButtonAbajo"
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:text="Button"
-        tools:layout_editor_absoluteX="156dp"
-        tools:layout_editor_absoluteY="382dp" />
-    <!-- style="=@style/myButton" Se le crea esto al hacer refactor-->
-    />
+<!--    <Button-->
+<!--        android:id="@+id/button3"-->
+<!--        style="@style/ButtonAbajo"-->
+<!--        android:layout_width="wrap_content"-->
+<!--        android:layout_height="wrap_content"-->
+<!--        android:text="Button"-->
+<!--        tools:layout_editor_absoluteX="156dp"-->
+<!--        tools:layout_editor_absoluteY="382dp" />-->
+<!--    &lt;!&ndash; style="=@style/myButton" Se le crea esto al hacer refactor&ndash;&gt;-->
+<!--    />-->
 
 
 </androidx.constraintlayout.widget.ConstraintLayout>
