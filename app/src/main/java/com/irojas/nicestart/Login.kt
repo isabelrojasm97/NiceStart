@@ -22,7 +22,7 @@ class Login : AppCompatActivity() {
 
     // De momento solo este método:
 
-    // Method for Signup button (referenced in XML android:onClick)
+    // Método de llamada para abrir la activity Signup (Referenciado en XML android:onClick)
     fun openSignup(v: View) {
         val intent = Intent(this@Login, Signup::class.java)
         startActivity(intent)

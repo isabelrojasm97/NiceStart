@@ -6,6 +6,6 @@
         android:endColor="@color/teal_700"
         android:angle="270">
 
-    </gradient>/
+    </gradient>
 
 </shape>
