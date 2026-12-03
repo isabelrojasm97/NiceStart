@@ -3,6 +3,7 @@ package com.irojas.nicestart
 import android.content.Intent
 import android.os.Bundle
 import android.view.View
+import android.widget.ImageView
 import androidx.activity.enableEdgeToEdge
 import androidx.appcompat.app.AppCompatActivity
 import androidx.core.view.ViewCompat
@@ -19,6 +20,9 @@ class Login : AppCompatActivity() {
             insets
         }
     }
+
+
+    // USO DE COIL
 
     // De momento solo este método:
 
