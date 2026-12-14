@@ -31,7 +31,7 @@
         android:id="@+id/textViewSplash"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:fontFamily="@font/barriecito"
+        android:fontFamily="@font/barriecitoregular"
         android:text="NiCESTART"
         android:textColor="@color/white"
         android:textSize="50sp"
